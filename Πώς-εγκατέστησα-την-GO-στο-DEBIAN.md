@@ -15,7 +15,7 @@
 
 ### Τοποθέτησε το στο τυπικό για εγκατάσταση της go path
 
-`mv go /usr/local/go'
+`mv go /usr/local/go`
 
 ### Δήλωσε το PATH
  `vim ~/.profile`
