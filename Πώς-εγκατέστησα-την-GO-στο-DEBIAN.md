@@ -8,6 +8,8 @@
 
 ### αποσυμπίεσε. Θα έχεις ένα directory ./go
 
+`tar xvf go1.7.4.linux-amd64.tar.gz`
+
 ### Διόρθωσε τα δικαιώματα
 `sudo  chown -R root:root ./go`
 
